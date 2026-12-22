@@ -4,6 +4,20 @@
 
 I’m a data scientist and founder with a background in actuarial science. I advise on where to invest in AI and lead technical teams from prototype to production.
 
+**[Explore Applied AI Lab](https://elenamoseyko.github.io/)** · [Case studies](https://elenamoseyko.com/case-studies/)
+
+## Interactive projects
+
+Each demo runs in your browser without a login or API key.
+
+| Live demo | What you can test | Source code |
+| --- | --- | --- |
+| [Healthcare Claims Intelligence](https://elenamoseyko.github.io/claims-ai-agent/) | Check a synthetic report for missing payments before treating a 45.7% drop in average provider PMPM as savings. | [Analytics](https://github.com/elenamoseyko/claims-ai-agent) · [Document AI](https://github.com/elenamoseyko/claims-document-ai-pdf-extract) |
+| [LeadThread AI](https://elenamoseyko.github.io/Leadthread-AI/) | Check a sales call against follow-up emails, resolve an ambiguous contact and review proposed CRM changes. | [Workflow](https://github.com/elenamoseyko/Leadthread-AI) |
+| [Prior Authorization Decision Simulator](https://elenamoseyko.github.io/Auto-Approval-Prior-Authorization-ML/) | Adjust the approval threshold for veterinary requests and weigh review time saved against the cost of false approvals. | [Model](https://github.com/elenamoseyko/Auto-Approval-Prior-Authorization-ML) |
+| [Clinical Knowledge Assistant](https://elenamoseyko.github.io/clinical-knowledge-assistant/) | Trace an answer about HER2 research to its source and see when the assistant declines a question. | [Retrieval](https://github.com/elenamoseyko/clinical-knowledge-assistant) |
+| [Glucose Intelligence](https://elenamoseyko.github.io/glucose-intelligence/) | Change a simulated meal and compare glucose forecasts with and without meal logs against a simple baseline. | [Forecasts](https://github.com/elenamoseyko/glucose-intelligence) |
+
 ## AI Strategy & Enterprise Delivery
 
 I prioritize use cases by business value, data readiness, and risk. To estimate ROI, I compare the cost of building and running a system with the time it saves and the errors it prevents.
@@ -17,14 +31,6 @@ I prioritize use cases by business value, data readiness, and risk. To estimate 
 - **Healthcare & life sciences** — claims and payment analytics, Medicare and Medicaid, risk adjustment, clinical NLP, and predictive modeling with EHR data.
 - **Financial services & insurance** — actuarial modeling, medical cost forecasting, claims reserving, and lease accounting under ASC 842.
 - **Federal government** — veterans’ benefits operations, workload forecasting, AI governance, and regulatory reporting.
-
-## Selected Projects
-
-| Project | What it does |
-| --- | --- |
-| [LeadThread AI](https://github.com/elenamoseyko/Leadthread-AI) (prototype) | Identifies commitments made on sales calls and drafts CRM updates and follow-up emails for human review. |
-| [Medical Claims Analyst](https://github.com/elenamoseyko/claims-ai-agent) | Calculates costs per member per month, flags unusual spending, and summarizes findings for analysts. |
-| [Claims Document AI](https://github.com/elenamoseyko/claims-document-ai-pdf-extract) | Extracts claims data from PDF reports, validates the figures, and generates Excel exhibits and structured JSON. |
 
 ## Technical Toolkit
 
