@@ -2,15 +2,15 @@
 
 **AI Strategy & Transformation | Enterprise AI Deployment | Applied Data Science**
 
-I’m a data scientist and founder with a background in actuarial science. I advise executives on where to invest in AI and lead technical teams from prototype to production.
+I’m a data scientist and founder with a background in actuarial science. I advise on where to invest in AI and lead technical teams from prototype to production.
 
 ## AI Strategy & Enterprise Delivery
 
 I prioritize use cases by business value, data readiness, and risk. To estimate ROI, I compare the cost of building and running a system with the time it saves and the errors it prevents.
 
 - I designed a document AI pipeline that **cut lease review from hours to minutes**. Accountants can trace extracted terms to the contract and check flagged values before generating Excel schedules.
-- At Deloitte, I **led a team of seven data scientists** and set standards for code quality, model documentation, responsible AI, and federal compliance.
-- At the U.S. Department of Veterans Affairs, I used R and Power BI to **automate training compliance checks for over 1,470 claims processors**. I also wrote the guide my team adopted for connecting Power BI to the enterprise data warehouse.
+- At Deloitte, I **led a team of data scientists** and set standards for code quality, model documentation, responsible AI, and federal compliance.
+- At the U.S. Department of Veterans Affairs, I used R and Power BI to **automate training compliance checks**. I also wrote the guide my team adopted for connecting Power BI to the enterprise data warehouse.
 
 ## Industry Expertise
 
